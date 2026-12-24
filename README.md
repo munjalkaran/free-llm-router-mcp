@@ -21,7 +21,7 @@ Not affiliated with or endorsed by any provider.
       "args": [
         "run", "-i", "--rm",
         "-e", "FREE_LLM_ROUTER_GROQ_KEY",
-        "ghcr.io/munjalkaran/free-llm-router-mcp:1.0.0"
+        "ghcr.io/munjalkaran/free-llm-router-mcp:1.1.0"
       ],
       "env": { "FREE_LLM_ROUTER_GROQ_KEY": "your-key" }
     }
@@ -53,10 +53,10 @@ Variables (prefix `FREE_LLM_ROUTER_`): `OPENROUTER_KEY`, `GROQ_KEY`, `GEMINI_KEY
 ## Support
 If this saves you time, you can support the project via [GitHub Sponsors](https://github.com/sponsors/munjalkaran).
 
-## Need Privacy Guard, Policy Rules & Audit Reports?
-Check out **Router Pro** (Pay what you want, minimum \$9 one-time zip download) — adds deterministic secret/PII guardrails, fail-closed folder rules (`public` / `internal` / `confidential`), rotating `0600` audit logs, a static HTML report, and optional checker verification:
-- **[Buy on Gumroad](https://krnmunjal.gumroad.com/l/router-pro)**
-- **[Buy on Polar.sh](https://buy.polar.sh/polar_cl_Um38XnkzTcvZomaqNyw00RxUGvvCwGZRaMIsl0433KO)**
+## Need Local Pre-Send Checks, Policy Rules & Audit Reports?
+Check out **Router Pro v1.1.0** (commercial license, Solo \$29 / Team \$99 / Org \$249, one-time zip download with 12 months of `1.x` updates) — adds deterministic secret/PII pattern checks (a speed bump, not a complete guarantee), fail-closed folder rules (`public` / `internal` / `confidential`), rotating `0600` audit logs, a static HTML report, and optional advisory checker verification:
+- **[Buy on Polar.sh (Primary)](https://buy.polar.sh/polar_cl_Um38XnkzTcvZomaqNyw00RxUGvvCwGZRaMIsl0433KO)**
+- **[Buy on Gumroad (Backup)](https://krnmunjal.gumroad.com/l/router-pro)**
 
 ## License
 MIT
