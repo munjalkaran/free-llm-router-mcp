@@ -10,9 +10,8 @@
   "version": "1.0.0",
   "packages": [
     {
-      "registryType": "npm",
-      "identifier": "free-llm-router-mcp",
-      "version": "1.0.0",
+      "registryType": "oci",
+      "identifier": "ghcr.io/munjalkaran/free-llm-router-mcp:1.0.0",
       "transport": {
         "type": "stdio"
       },

@@ -12,13 +12,30 @@ Not affiliated with or endorsed by any provider.
 - You must follow each provider's terms. Free limits and models can change.
 - OpenRouter is limited to free models. For other providers, use a key without billing if you need $0.
 
-## Setup
+## Setup (Docker / GHCR)
 ```json
 {
   "mcpServers": {
     "free-llm-router": {
-      "command": "npx",
-      "args": ["-y", "free-llm-router-mcp@1.0.0"],
+      "command": "docker",
+      "args": [
+        "run", "-i", "--rm",
+        "-e", "FREE_LLM_ROUTER_GROQ_KEY",
+        "ghcr.io/munjalkaran/free-llm-router-mcp:1.0.0"
+      ],
+      "env": { "FREE_LLM_ROUTER_GROQ_KEY": "your-key" }
+    }
+  }
+}
+```
+
+Or run directly from source with Node 22+:
+```json
+{
+  "mcpServers": {
+    "free-llm-router": {
+      "command": "node",
+      "args": ["/path/to/free-llm-router-mcp/bin/free-llm-router-mcp.mjs"],
       "env": { "FREE_LLM_ROUTER_GROQ_KEY": "your-key" }
     }
   }
@@ -32,6 +49,9 @@ Variables (prefix `FREE_LLM_ROUTER_`): `OPENROUTER_KEY`, `GROQ_KEY`, `GEMINI_KEY
 
 ## Tools
 `delegate_task`, `router_status`
+
+## Support
+If this saves you time, you can support the project via GitHub Sponsors.
 
 ## License
 MIT
