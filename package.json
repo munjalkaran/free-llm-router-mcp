@@ -2,47 +2,19 @@
   "name": "free-llm-router-mcp",
   "version": "1.0.0",
   "mcpName": "io.github.munjalkaran/free-llm-router-mcp",
-  "description": "Zero-dependency MCP server that routes tasks across $0 free cloud LLM pools with automatic failover.",
+  "description": "Small zero-dependency MCP server that routes subtasks to your own free-tier LLM keys.",
   "type": "module",
-  "bin": {
-    "free-llm-router-mcp": "./bin/free-llm-router-mcp.mjs"
-  },
-  "files": [
-    "bin/free-llm-router-mcp.mjs",
-    "server.json",
-    "README.md",
-    "LICENSE"
-  ],
+  "bin": { "free-llm-router-mcp": "bin/free-llm-router-mcp.mjs" },
+  "files": ["bin/free-llm-router-mcp.mjs", "server.json", "README.md", "LICENSE"],
   "scripts": {
-    "start": "node ./bin/free-llm-router-mcp.mjs",
-    "check": "node --check ./bin/free-llm-router-mcp.mjs"
+    "check": "node --check bin/free-llm-router-mcp.mjs",
+    "test": "node --test test/router.test.mjs"
   },
-  "engines": {
-    "node": ">=18.0.0"
-  },
-  "keywords": [
-    "mcp",
-    "model-context-protocol",
-    "llm-router",
-    "free-llm",
-    "openrouter",
-    "groq",
-    "gemini",
-    "nvidia-nim",
-    "zhipu",
-    "pollinations",
-    "cohere",
-    "sarvam",
-    "huggingface"
-  ],
+  "engines": { "node": ">=22.0.0" },
+  "keywords": ["mcp", "model-context-protocol", "llm-router", "openrouter", "groq", "gemini"],
   "author": "Karan Munjal",
   "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/munjalkaran/free-llm-router-mcp.git"
-  },
-  "bugs": {
-    "url": "https://github.com/munjalkaran/free-llm-router-mcp/issues"
-  },
+  "repository": { "type": "git", "url": "git+https://github.com/munjalkaran/free-llm-router-mcp.git" },
+  "bugs": { "url": "https://github.com/munjalkaran/free-llm-router-mcp/issues" },
   "homepage": "https://github.com/munjalkaran/free-llm-router-mcp#readme"
 }

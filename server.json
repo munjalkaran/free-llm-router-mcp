@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.munjalkaran/free-llm-router-mcp",
   "title": "Free LLM Router MCP",
-  "description": "Route agent tasks across $0 free cloud LLM pools with auto-failover and keyless fallback.",
+  "description": "Route subtasks to your own free-tier LLM keys, with simple failover.",
   "repository": {
     "url": "https://github.com/munjalkaran/free-llm-router-mcp",
     "source": "github"
@@ -18,74 +18,62 @@
       },
       "environmentVariables": [
         {
-          "name": "OPENROUTER_API_KEY",
-          "description": "Optional free OpenRouter API key (strict $0 :free models guard enabled by default).",
+          "name": "FREE_LLM_ROUTER_OPENROUTER_KEY",
+          "description": "OpenRouter API key.",
           "isRequired": false,
           "isSecret": true
         },
         {
-          "name": "GEMINI_API_KEY",
-          "description": "Optional free Google AI Studio API key.",
-          "isRequired": false,
-          "isSecret": true
-        },
-        {
-          "name": "GROQ_API_KEY",
-          "description": "Optional free Groq Cloud API key.",
-          "isRequired": false,
-          "isSecret": true
-        },
-        {
-          "name": "NVIDIA_API_KEY",
-          "description": "Optional free NVIDIA NIM API key.",
-          "isRequired": false,
-          "isSecret": true
-        },
-        {
-          "name": "ZHIPU_API_KEY",
-          "description": "Optional free Z.ai / Zhipu GLM Flash API key (locked to glm-4.5-flash and glm-4.7-flash).",
-          "isRequired": false,
-          "isSecret": true
-        },
-        {
-          "name": "SARVAM_API_KEY",
-          "description": "Optional free Sarvam AI API key.",
-          "isRequired": false,
-          "isSecret": true
-        },
-        {
-          "name": "COHERE_API_KEY",
-          "description": "Optional free Cohere Trial API key (1,000 calls/month).",
-          "isRequired": false,
-          "isSecret": true
-        },
-        {
-          "name": "HF_TOKEN",
-          "description": "Optional free Hugging Face Router token (serverless inference scope).",
-          "isRequired": false,
-          "isSecret": true
-        },
-        {
-          "name": "CUSTOM_OPENAI_BASE_URL",
-          "description": "Optional OpenAI-compatible base URL (e.g. Cloudflare Workers AI).",
+          "name": "FREE_LLM_ROUTER_OPENROUTER_MODEL",
+          "description": "Free model ID.",
           "isRequired": false,
           "isSecret": false
         },
         {
-          "name": "CUSTOM_OPENAI_API_KEY",
-          "description": "Optional API key for CUSTOM_OPENAI_BASE_URL.",
+          "name": "FREE_LLM_ROUTER_GROQ_KEY",
+          "description": "Groq API key.",
           "isRequired": false,
           "isSecret": true
         },
         {
-          "name": "CUSTOM_OPENAI_MODEL",
-          "description": "Optional model ID for CUSTOM_OPENAI_BASE_URL.",
+          "name": "FREE_LLM_ROUTER_GROQ_MODEL",
+          "description": "Groq model ID.",
           "isRequired": false,
           "isSecret": false
         },
         {
-          "name": "FREE_LLM_ROUTER_HOME",
-          "description": "Optional custom config directory (defaults to ~/.config/free-llm-router).",
+          "name": "FREE_LLM_ROUTER_GEMINI_KEY",
+          "description": "Gemini API key.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "FREE_LLM_ROUTER_GEMINI_MODEL",
+          "description": "Gemini model ID.",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "FREE_LLM_ROUTER_CUSTOM_URL",
+          "description": "OpenAI-compatible base URL.",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "FREE_LLM_ROUTER_CUSTOM_KEY",
+          "description": "Key for the custom URL.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "FREE_LLM_ROUTER_CUSTOM_MODEL",
+          "description": "Model ID for the custom URL.",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "FREE_LLM_ROUTER_ROOT",
+          "description": "Folder that context_files may read. Off if unset.",
           "isRequired": false,
           "isSecret": false
         }
