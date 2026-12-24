@@ -51,7 +51,10 @@ Variables (prefix `FREE_LLM_ROUTER_`): `OPENROUTER_KEY`, `GROQ_KEY`, `GEMINI_KEY
 `delegate_task`, `router_status`
 
 ## Support
-If this saves you time, you can support the project via GitHub Sponsors.
+If this saves you time, you can support the project via [GitHub Sponsors](https://github.com/sponsors/munjalkaran).
+
+## Need Privacy Guard, Policy Rules & Audit Reports?
+Check out **[Router Pro](https://krnmunjal.gumroad.com/l/router-pro)** (Pay what you want, minimum \$9 one-time zip download) — adds deterministic secret/PII guardrails, fail-closed folder rules (`public` / `internal` / `confidential`), rotating `0600` audit logs, a static HTML report, and optional checker verification.
 
 ## License
 MIT
