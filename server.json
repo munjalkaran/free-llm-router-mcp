@@ -1,0 +1,95 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.munjalkaran/free-llm-router-mcp",
+  "title": "Free LLM Router MCP",
+  "description": "Route agent tasks across $0 free cloud LLM pools with auto-failover and keyless fallback.",
+  "repository": {
+    "url": "https://github.com/munjalkaran/free-llm-router-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "free-llm-router-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "OPENROUTER_API_KEY",
+          "description": "Optional free OpenRouter API key (strict $0 :free models guard enabled by default).",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "GEMINI_API_KEY",
+          "description": "Optional free Google AI Studio API key.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "GROQ_API_KEY",
+          "description": "Optional free Groq Cloud API key.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "NVIDIA_API_KEY",
+          "description": "Optional free NVIDIA NIM API key.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "ZHIPU_API_KEY",
+          "description": "Optional free Z.ai / Zhipu GLM Flash API key (locked to glm-4.5-flash and glm-4.7-flash).",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "SARVAM_API_KEY",
+          "description": "Optional free Sarvam AI API key.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "COHERE_API_KEY",
+          "description": "Optional free Cohere Trial API key (1,000 calls/month).",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "HF_TOKEN",
+          "description": "Optional free Hugging Face Router token (serverless inference scope).",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "CUSTOM_OPENAI_BASE_URL",
+          "description": "Optional OpenAI-compatible base URL (e.g. Cloudflare Workers AI).",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "CUSTOM_OPENAI_API_KEY",
+          "description": "Optional API key for CUSTOM_OPENAI_BASE_URL.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "CUSTOM_OPENAI_MODEL",
+          "description": "Optional model ID for CUSTOM_OPENAI_BASE_URL.",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "FREE_LLM_ROUTER_HOME",
+          "description": "Optional custom config directory (defaults to ~/.config/free-llm-router).",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
